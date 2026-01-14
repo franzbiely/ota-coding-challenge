@@ -133,9 +133,9 @@ export function PostsTable() {
             ))}
           </div>
         ) : error ? (
-          <div className="p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg">
-            <p className="text-red-800 dark:text-red-200 font-medium">Error loading posts</p>
-            <p className="text-sm text-red-600 dark:text-red-400 mt-1">
+          <div className="p-4 bg-black dark:bg-white border border-black dark:border-white rounded-lg">
+            <p className="text-white dark:text-black font-medium">Error loading posts</p>
+            <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
               {error instanceof Error ? error.message : 'Failed to fetch posts'}
             </p>
           </div>
@@ -202,7 +202,7 @@ export function PostsTable() {
                         </p>
                       </TableCell>
                       <TableCell>
-                        <span className="px-2 py-1 text-xs font-medium rounded bg-primary/10 text-primary">
+                        <span className="px-2 py-1 text-xs font-medium rounded bg-black dark:bg-white text-white dark:text-black border border-black dark:border-white">
                           {post.platform}
                         </span>
                       </TableCell>

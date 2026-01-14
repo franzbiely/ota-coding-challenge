@@ -112,7 +112,7 @@ export function AuthCheck({ children }: { children: React.ReactNode }) {
                 />
               </div>
               {error && (
-                <p className="text-sm text-red-600 dark:text-red-400">{error}</p>
+                <p className="text-sm text-black dark:text-white">{error}</p>
               )}
               <Button type="submit" className="w-full" disabled={loadingAuth}>
                 {loadingAuth ? 'Loading...' : isSignUp ? 'Sign Up' : 'Sign In'}

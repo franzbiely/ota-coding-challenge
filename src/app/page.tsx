@@ -24,9 +24,9 @@ function DashboardContent() {
       <div className="container mx-auto p-6">
         <div className="mb-8">
           <h1 className="text-3xl font-bold">Social Media Analytics</h1>
-          <div className="mt-4 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg">
-            <p className="text-red-800 dark:text-red-200 font-medium">Error loading data</p>
-            <p className="text-sm text-red-600 dark:text-red-400 mt-1">
+          <div className="mt-4 p-4 bg-black dark:bg-white border border-black dark:border-white rounded-lg">
+            <p className="text-white dark:text-black font-medium">Error loading data</p>
+            <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
               {error instanceof Error ? error.message : 'Failed to fetch analytics. Please check your authentication and try again.'}
             </p>
           </div>

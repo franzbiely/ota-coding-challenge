@@ -51,21 +51,21 @@ export function EngagementChart() {
                 <Line 
                   type="monotone" 
                   dataKey="engagement" 
-                  stroke="hsl(var(--chart-1))" 
+                  stroke="#000000" 
                   name="Total Engagement"
                   strokeWidth={2}
                 />
                 <Line 
                   type="monotone" 
                   dataKey="likes" 
-                  stroke="hsl(var(--chart-2))" 
+                  stroke="#333333" 
                   name="Likes"
                   strokeWidth={2}
                 />
                 <Line 
                   type="monotone" 
                   dataKey="comments" 
-                  stroke="hsl(var(--chart-3))" 
+                  stroke="#666666" 
                   name="Comments"
                   strokeWidth={2}
                 />
@@ -81,8 +81,8 @@ export function EngagementChart() {
                   type="monotone"
                   dataKey="engagement"
                   stackId="1"
-                  stroke="hsl(var(--chart-1))"
-                  fill="hsl(var(--chart-1))"
+                  stroke="#000000"
+                  fill="#000000"
                   fillOpacity={0.6}
                   name="Total Engagement"
                 />
@@ -90,8 +90,8 @@ export function EngagementChart() {
                   type="monotone"
                   dataKey="likes"
                   stackId="2"
-                  stroke="hsl(var(--chart-2))"
-                  fill="hsl(var(--chart-2))"
+                  stroke="#333333"
+                  fill="#333333"
                   fillOpacity={0.6}
                   name="Likes"
                 />
@@ -99,8 +99,8 @@ export function EngagementChart() {
                   type="monotone"
                   dataKey="comments"
                   stackId="3"
-                  stroke="hsl(var(--chart-3))"
-                  fill="hsl(var(--chart-3))"
+                  stroke="#666666"
+                  fill="#666666"
                   fillOpacity={0.6}
                   name="Comments"
                 />

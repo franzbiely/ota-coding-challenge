@@ -21,7 +21,7 @@ export function StatsCard({ title, value, change, icon: Icon, description }: Sta
       <CardContent>
         <div className="text-2xl font-bold">{value}</div>
         {change !== undefined && (
-          <p className={`text-xs mt-1 ${change >= 0 ? 'text-green-600 dark:text-green-400' : 'text-red-600 dark:text-red-400'}`}>
+          <p className={`text-xs mt-1 ${change >= 0 ? 'text-black dark:text-white' : 'text-gray-600 dark:text-gray-400'}`}>
             {change >= 0 ? '+' : ''}{change}% from last month
           </p>
         )}

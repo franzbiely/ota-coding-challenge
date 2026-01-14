@@ -46,7 +46,7 @@ export function PostDetailModal() {
 
             <div>
               <div className="flex items-center gap-2 mb-2">
-                <span className="px-2 py-1 text-xs font-medium rounded bg-primary/10 text-primary">
+                <span className="px-2 py-1 text-xs font-medium rounded bg-black dark:bg-white text-white dark:text-black border border-black dark:border-white">
                   {post.platform}
                 </span>
                 <div className="flex items-center gap-1 text-sm text-muted-foreground">
@@ -62,25 +62,25 @@ export function PostDetailModal() {
             </div>
 
             <div className="grid grid-cols-3 gap-4">
-              <div className="p-4 rounded-lg border bg-card">
+              <div className="p-4 rounded-lg border border-black dark:border-white bg-white dark:bg-black">
                 <div className="flex items-center gap-2 mb-2">
-                  <Heart className="h-4 w-4 text-red-500" />
+                  <Heart className="h-4 w-4 text-black dark:text-white" />
                   <span className="text-sm font-medium">Likes</span>
                 </div>
                 <p className="text-2xl font-bold">{post.likes.toLocaleString()}</p>
               </div>
 
-              <div className="p-4 rounded-lg border bg-card">
+              <div className="p-4 rounded-lg border border-black dark:border-white bg-white dark:bg-black">
                 <div className="flex items-center gap-2 mb-2">
-                  <MessageCircle className="h-4 w-4 text-blue-500" />
+                  <MessageCircle className="h-4 w-4 text-black dark:text-white" />
                   <span className="text-sm font-medium">Comments</span>
                 </div>
                 <p className="text-2xl font-bold">{post.comments.toLocaleString()}</p>
               </div>
 
-              <div className="p-4 rounded-lg border bg-card">
+              <div className="p-4 rounded-lg border border-black dark:border-white bg-white dark:bg-black">
                 <div className="flex items-center gap-2 mb-2">
-                  <Share2 className="h-4 w-4 text-green-500" />
+                  <Share2 className="h-4 w-4 text-black dark:text-white" />
                   <span className="text-sm font-medium">Shares</span>
                 </div>
                 <p className="text-2xl font-bold">{post.shares.toLocaleString()}</p>
@@ -88,14 +88,14 @@ export function PostDetailModal() {
             </div>
 
             <div className="grid grid-cols-2 gap-4">
-              <div className="p-4 rounded-lg border bg-card">
+              <div className="p-4 rounded-lg border border-black dark:border-white bg-white dark:bg-black">
                 <span className="text-sm font-medium text-muted-foreground">Total Engagement</span>
                 <p className="text-2xl font-bold mt-2">
                   {(post.likes + post.comments + post.shares).toLocaleString()}
                 </p>
               </div>
 
-              <div className="p-4 rounded-lg border bg-card">
+              <div className="p-4 rounded-lg border border-black dark:border-white bg-white dark:bg-black">
                 <span className="text-sm font-medium text-muted-foreground">Engagement Rate</span>
                 <p className="text-2xl font-bold mt-2">
                   {parseFloat(post.engagement_rate.toString()).toFixed(2)}%
